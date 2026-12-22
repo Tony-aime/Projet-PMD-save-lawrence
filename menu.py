@@ -36,4 +36,3 @@ def exit_game():
     print(" A la prochaine !")
 
 main_menu()    
-            
